@@ -1,0 +1,106 @@
+<!--File description: index.html file for my dev portfolio page. Note: Additional comments are writen as a personal ref for future for revision-->
+
+<!--Additional features added beyond scope of work:
+-Nav Bar
+-Auto light/dark mode
+-Custom CSS file
+-Boostrap icons and font imported via CDN link from Google and GetBoostrap-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <!--Boilerplate code in semantic Head tag. Background page info.-->
+  <head>
+    <title>Maverick Kwong's Developer Portfolio Page</title>
+    <meta charset="UTF-8" />
+    <!--Set viewport to fit different screen sizes ie PC Monitor and mobile, intial zoom set to 100%-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <!--Importing Bootstrap Icons via CDN Link for Contact icons.-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--Importing from Google Font free service for a font that I like. I swap between different machines so I don't need to install font in both machines.-->
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500&family=JetBrains+Mono:wght@400;500" rel="stylesheet">
+    <!--Favicon-->
+    <link rel="icon" type="image/png" href="favicon_blackhole.png">
+  </head>
+
+  <body>
+    <!--Navigation bar for different sections. Need to add smooth scrolling.-->
+    <nav class="navigation-bar">
+      <div class="nav-links">
+          <a href="#about">About me</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Work Experience</a>
+          <a href="#contact">Contact</a>
+      </div>
+
+      <!--Add buttons to toggle between light and dark theme and auto based on pc clock-->
+      <div class="theme-buttons">
+      <button id="light-mode-btn">
+          <i class="bi bi-sun-fill"></i>
+      </button>
+      <button id="auto-mode-btn">
+          <i class="bi bi-circle-half"></i>
+      </button>
+      <button id="dark-mode-btn">
+          <i class="bi bi-moon-fill"></i>
+      </button>
+      </div>
+    </nav>
+
+    <!--Header class for me to define hero content for introduction-->
+    <header class="hero">
+      <div class="hero-content">
+          <!--Adding class to profile pic to style it in css-->
+          <img src="profile-pic.png" class="profile-pic">
+          <div class="hero-text">
+              <h1>Kwong Kah Hin (Maverick)</h1>
+              <p class="tagline">&gt;&gt;&gt; Aspiring Web/AI Developer</p>
+          </div>
+      </div>
+    </header>
+
+    <!--Naming main sections as mainSections for CSS styling, id for nav links-->
+    <main>
+      <section id="about" class="mainSections"> <!--Defining id "about" for nav links-->
+        <h2>About me</h2>
+        <p>From Project Manager in Solar, to business owner and now to aspiring AI-Native Web/Software Dev. I love to always challenge myself and apply my skills and experience to solve challenges in organisations.</p>
+      </section>
+
+      <!--id for generic container. I don't want ul to list out the skills, i wanted side by side. It is difficult to manually change the spacing for each item-->
+      <section id="skills" class="mainSections"> <!--Defining id "skills" for nav links-->
+        <h2>Technical skills</h2>
+        <div class="skill-tags"> <!--Create container class to adjust layout-->
+            <span class="skill-tag">html</span> <!--Span is used instead of div to let skills sit side by side. Div is full width line, span is inline-->
+            <span class="skill-tag">css</span>
+            <span class="skill-tag">javascript</span>
+            <span class="skill-tag">github</span>
+            <span class="skill-tag">project management</span>
+        </div>
+      </section>
+
+      <!--Work Experience section-->
+      <section id="experience" class="mainSections">
+        <h2>Work experience</h2>
+        <p>Sigma School AI Native Web Dev.</p>
+      </section>
+
+      <!--Contact section-->
+      <section id="contact" class="mainSections">
+        <div class="contact-icons"> <!--Create container class to adjust layout-->
+            <a href="https://www.linkedin.com/in/maverickkwong/">
+                <i class="bi bi-linkedin"></i> <!--Link directly to the font-->
+            </a>
+            <a href="https://github.com/maverickkw">
+                <i class="bi bi-github"></i>
+            </a>
+            <a href="mailto:kahhin.kwong@gmail.com">
+                <i class="bi bi-envelope-fill"></i>
+            </a>
+        </div>
+      </section>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
